@@ -2,7 +2,7 @@
 
 A Logistic Regression model and Streamlit app that predict whether a loan application would be approved. Educational project, not for real lending decisions.
 
-**Live app:** ADD YOUR APP LINK HERE
+**Live app:** https://loadapprovalpredictionsystem-opr3btzyhzwmj6n4xtsudh.streamlit.app/
 
 ## Tools used
 
