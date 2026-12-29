@@ -66,7 +66,7 @@ Confusion matrix: 215 true negatives, 9 false positives, 16 false negatives, 160
 ## Screenshots
 
 ![Correlation heatmap](screenshots/heatmap.png)
-![Confusion matrix]()
+![Confusion matrix](Screenshots/confusion_matrix.png)
 ![Working application](Screenshots/app.png)
 
 ## How to reproduce
