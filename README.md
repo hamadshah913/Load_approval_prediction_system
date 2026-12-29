@@ -90,4 +90,4 @@ Confusion matrix: 215 true negatives, 9 false positives, 16 false negatives, 160
 
 ## Author
 
-YOUR NAME, computer science student
+Hamad Shah, computer science student
