@@ -66,8 +66,8 @@ Confusion matrix: 215 true negatives, 9 false positives, 16 false negatives, 160
 ## Screenshots
 
 ![Correlation heatmap](screenshots/heatmap.png)
-![Confusion matrix](https://github.com/hamadshah913/Load_approval_prediction_system/commit/2606188be9af1e221487d8dbb207b5ceb139173a)
-![Working application](screenshots/app.png)
+![Confusion matrix]()
+![Working application](Screenshots/app.png)
 
 ## How to reproduce
 
